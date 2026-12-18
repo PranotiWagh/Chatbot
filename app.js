@@ -1,4 +1,4 @@
-const USE_MOCK_API = true;
+const USE_MOCK_API = false;
 const API_ENDPOINT = "http://localhost:8000/api/chat";
 const STORAGE_KEY = "orbit-chat-state-v1";
 const THEME_KEY = "orbit-theme";
